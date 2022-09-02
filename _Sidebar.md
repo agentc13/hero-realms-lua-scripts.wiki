@@ -3,7 +3,7 @@
 - [Goal](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki#goal)
 - [Overview](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki#overview)
 
-## [Predefined Constants](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki#predefined-constants)
+## [Predefined Constants](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki#players)
 
 - [Players](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki#players)
 - [Locations](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki#locations)
