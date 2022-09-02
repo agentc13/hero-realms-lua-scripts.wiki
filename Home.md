@@ -2,10 +2,6 @@
 
 **This is a modified Markdown version of the pdf provided by WWG, this is not my creation, just my edits/and formatting**
 
-
-***
-
-
 ### Goal
 
 To standardize naming of all lua effects to make it clear what kind of effect it is.
@@ -19,8 +15,6 @@ Other goals
 
 - as few top level functions as possible
 - try to use methods to free the user from having to remember how to deal with similar related types, e.g. intexpression, intcardexpression etc
-
-***
 
 ## Overview
 
@@ -58,4 +52,3 @@ Arkus’ Ally Ability:
 - Trigger: automatic
 - Trigger condition: When Imperial ally ability is met
 - Effect: Gain 6 health
-***
