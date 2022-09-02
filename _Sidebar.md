@@ -10,8 +10,8 @@
 
 [Factions](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/PredefinedConstants#factions)
 
-[BoolCardExpressions](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/
-BoolCardExpressions#boolcardexpressions)
+[BoolCardExpressions](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/BoolCardExpressions#boolcardexpressions)
+
 [Operators](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/BoolCardExpressions#operators)
 
 [Usage](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/BoolCardExpressions#usage)
@@ -26,22 +26,22 @@ BoolCardExpressions#boolcardexpressions)
 
 [Conversions](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/Selectors#conversions)
 
-[Predefined selectors](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/
-Selectors#predefined-selectors)
+[Predefined selectors](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/Selectors#predefined-selectors)
+
 [IntExpression](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/IntExpression#intexpression)
 
 [StringExpression](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/IntExpression#stringexpression)
 
-[IntCardExpression](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/
-IntExpression#intcardexpression)  
+[IntCardExpression](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/IntExpression#intcardexpression)
+
 [BoolExpression](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/IntExpression#boolexpression)
 
 [Negate](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/IntExpression#negate)
 
 [Combining](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/IntExpression#combining)
 
-[Extended examples](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/
-IntExpression#extended-examples)
+[Extended examples](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/IntExpression#extended-examples)
+
 [Effects](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/Effects#effects)
 
 [Simple Effect](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/Effects#simple-effect)
