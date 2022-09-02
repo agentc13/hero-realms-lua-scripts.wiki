@@ -4,11 +4,7 @@
 
 [Overview](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/Lua-Effect-Documentation#overview)
 
-
-Predefined Constants
--[Players](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/PredefinedConstants#players)
--[Locations](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/PredefinedConstants#locations)
--[Factions](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/PredefinedConstants#factions)
+Predefined Constants -[Players](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/PredefinedConstants#players) -[Locations](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/PredefinedConstants#locations) -[Factions](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/PredefinedConstants#factions)
 
 [BoolCardExpressions](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki/BoolCardExpressions#boolcardexpressions)
 
