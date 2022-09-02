@@ -1,4 +1,4 @@
-# Lua Effect Documentation
+# [Lua Effect Documentation](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki#lua-effect-documentation)
 
 - [Goal](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki#goal)
 - [Overview](https://github.com/agentc13/Hero-Realms-Lua-Scripts/wiki#overview)
