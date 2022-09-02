@@ -2,7 +2,9 @@
 
 **This is a modified Markdown version of the pdf provided by WWG, this is not my creation, just my edits/and formatting**
 
-Everything included in this wiki is © 2022 Wise Wizard Games, LLC.
+
+***
+
 
 ### Goal
 
@@ -17,6 +19,8 @@ Other goals
 
 - as few top level functions as possible
 - try to use methods to free the user from having to remember how to deal with similar related types, e.g. intexpression, intcardexpression etc
+
+***
 
 ## Overview
 
@@ -54,3 +58,4 @@ Arkus’ Ally Ability:
 - Trigger: automatic
 - Trigger condition: When Imperial ally ability is met
 - Effect: Gain 6 health
+***
